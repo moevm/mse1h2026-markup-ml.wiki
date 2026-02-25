@@ -28,16 +28,16 @@
 
 Ниже на Рисунках 1-4 представлен макет графического интерфейса проекта. 
 
-![Рис. 1 - Суть проекта](https://github.com/vanyanenkov/mse/blob/main/mse/Cover%20(2).png)
+![](https://github.com/vanyanenkov/mse/blob/main/mse/Cover%20(2).png)
+*Рис. 1 - Суть проекта*
 
+![](https://github.com/vanyanenkov/mse/blob/main/mse/Goal.png)
+*Рис. 2 - Демонстрация бизнес логики*
 
-![Рис. 2 - Демонстрация бизнес логики](https://github.com/vanyanenkov/mse/blob/main/mse/Goal.png)
-
-
-![Рис. 3 - ](https://github.com/vanyanenkov/mse/blob/main/mse/User%20flow.png)
-
-
-![Рис. 4 - ](https://github.com/vanyanenkov/mse/blob/main/mse/ML-auto.png)
+![](https://github.com/vanyanenkov/mse/blob/main/mse/User%20flow.png)
+*Рис. 3 - *
+![](https://github.com/vanyanenkov/mse/blob/main/mse/ML-auto.png)
+*Рис. 4 - *
 
 # Сценарии использования — Веб-платформа AutoML для компьютерного зрения (YOLO)
 
