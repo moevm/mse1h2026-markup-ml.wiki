@@ -26,16 +26,18 @@
 
 Конечным результатом работы для пользователя является лучшая модель в формате .pt, результаты экспериментов и сохранённый процесс подбора гиперпараметров. 
 
-![alt](https://github.com/vanyanenkov/mse/blob/main/mse/Cover%20(2).png)
+Ниже на Рисунках 1-4 представлен макет графического интерфейса проекта. 
+
+![Рис. 1 - Суть проекта](https://github.com/vanyanenkov/mse/blob/main/mse/Cover%20(2).png)
 
 
-![alt](https://github.com/vanyanenkov/mse/blob/main/mse/Goal.png)
+![Рис. 2 - Демонстрация бизнес логики](https://github.com/vanyanenkov/mse/blob/main/mse/Goal.png)
 
 
-![alt](https://github.com/vanyanenkov/mse/blob/main/mse/User%20flow.png)
+![Рис. 3 - ](https://github.com/vanyanenkov/mse/blob/main/mse/User%20flow.png)
 
 
-![alt](https://github.com/vanyanenkov/mse/blob/main/mse/ML-auto.png)
+![Рис. 4 - ](https://github.com/vanyanenkov/mse/blob/main/mse/ML-auto.png)
 
 # Сценарии использования — Веб-платформа AutoML для компьютерного зрения (YOLO)
 
