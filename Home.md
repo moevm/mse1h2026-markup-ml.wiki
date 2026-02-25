@@ -35,9 +35,9 @@
 *Рис. 2 - Демонстрация бизнес логики*
 
 ![](https://github.com/vanyanenkov/mse/blob/main/mse/User%20flow.png)
-*Рис. 3 - *
+*Рис. 3 - Архитектура страниц и сценарий пользователя*
 ![](https://github.com/vanyanenkov/mse/blob/main/mse/ML-auto.png)
-*Рис. 4 - *
+*Рис. 4 - Главная страница проекта*
 
 # Сценарии использования — Веб-платформа AutoML для компьютерного зрения (YOLO)
 
