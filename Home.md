@@ -28,6 +28,10 @@
 ![alt](https://github.com/vanyanenkov/mse/blob/main/mse/Cover%20(2).png)
 
 
+![alt](https://github.com/vanyanenkov/mse/blob/main/mse/Goal.png)
+
+
+
 # Сценарии использования — Веб-платформа AutoML для компьютерного зрения (YOLO)
 
 ## Сценарий 1: Базовый сценарий (Успешный подбор модели)
