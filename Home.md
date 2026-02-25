@@ -36,6 +36,7 @@
 
 ![](https://github.com/vanyanenkov/mse/blob/main/mse/User%20flow.png)
 *Рис. 3 - Архитектура страниц и сценарий пользователя*
+
 ![](https://github.com/vanyanenkov/mse/blob/main/mse/ML-auto.png)
 *Рис. 4 - Главная страница проекта*
 
