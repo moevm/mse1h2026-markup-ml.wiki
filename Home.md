@@ -25,12 +25,17 @@
 Результатом проекта является разработанная веб-платформа, предоставляющая пользователю возможность выполнить поиск лучшей модели для заданного датасета.
 
 Конечным результатом работы для пользователя является лучшая модель в формате .pt, результаты экспериментов и сохранённый процесс подбора гиперпараметров. 
+
 ![alt](https://github.com/vanyanenkov/mse/blob/main/mse/Cover%20(2).png)
 
 
 ![alt](https://github.com/vanyanenkov/mse/blob/main/mse/Goal.png)
 
+
 ![alt](https://github.com/vanyanenkov/mse/blob/main/mse/User%20flow.png)
+
+
+![alt](https://github.com/vanyanenkov/mse/blob/main/mse/ML-auto.png)
 
 # Сценарии использования — Веб-платформа AutoML для компьютерного зрения (YOLO)
 
