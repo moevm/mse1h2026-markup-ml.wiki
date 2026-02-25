@@ -30,7 +30,7 @@
 
 ![alt](https://github.com/vanyanenkov/mse/blob/main/mse/Goal.png)
 
-
+![alt](https://github.com/vanyanenkov/mse/blob/main/mse/User%20flow.png)
 
 # Сценарии использования — Веб-платформа AutoML для компьютерного зрения (YOLO)
 
